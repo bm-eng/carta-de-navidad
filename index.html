@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Navidad, Amor Mío!</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-image"></div>
+    
+    <div class="card-wrapper"> 
+
+        <input type="checkbox" id="open-card" hidden>
+
+        <label for="open-card" class="envelope-cover">
+            <div class="stamp"></div> 
+            <h2 class="cover-text">Toca para Abrir</h2>
+            <div class="small-text">De: Emma</div> 
+        </label>
+
+        <div class="card-content">
+            <header>
+                <h1 class="title">Feliz Navidad Amor Mío</h1>
+                <p class="subtitle">11 Meses y Nuestra Primera Navidad Juntos</p>
+            </header>
+
+            <section class="message-body">
+                <p>
+                    En esta fecha tan especial no solo pasamos nuestra primera navidad juntos, 
+                    también cumplimos 11 meses de la hermosa relación que tenemos.
+                </p>
+                <p>
+                    Te amo hoy y siempre amor, felices 11 meses juntos y feliz navidad.
+                </p>
+            </section>
+
+            <section class="secret-message">
+                <p class="signature">Te amo tres millones ❤️</p>
+            </section>
+
+            <div class="stamp-decoration top-left"></div>
+            <div class="stamp-decoration top-right"></div>
+            <div class="stamp-decoration bottom-left"></div>
+            <div class="stamp-decoration bottom-right"></div>
+        </div>
+
+    </div> 
+    
+    <audio id="musicaNavidad" loop autoplay>
+        <source src="cancion-navidad.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+<script>
+        document.getElementById('open-card').addEventListener('change', function() {
+            if(this.checked) {
+                document.getElementById('musicaNavidad').play();
+            }
+        });
+    </script>
+</body>
+</html>
+
